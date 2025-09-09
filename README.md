@@ -45,9 +45,8 @@ Make sure your environment includes:
 - Package manager (`pip` recommended)
 
 ### Installation
+**Clone the repository**  
 
-1. **Clone the repository**  
-   ```bash
    git clone https://github.com/panamyrt/Product-Finder-REST-API.git
    cd Product-Finder-Web-REST-API
    Install dependencies: pip install flask flask-pymongo flask-cors numpy
