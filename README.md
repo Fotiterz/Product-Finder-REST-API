@@ -47,7 +47,7 @@ Make sure your environment includes:
 ### Installation
 **Clone the repository**  
 
-   git clone https://github.com/panamyrt/Product-Finder-REST-API.git 
+   git clone https://github.com/Fotiterz/Product-Finder-REST-API.git
    
    cd Product-Finder-Web-REST-API
    
