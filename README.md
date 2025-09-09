@@ -47,11 +47,16 @@ Make sure your environment includes:
 ### Installation
 **Clone the repository**  
 
-   git clone https://github.com/panamyrt/Product-Finder-REST-API.git
+   git clone https://github.com/panamyrt/Product-Finder-REST-API.git 
+   
    cd Product-Finder-Web-REST-API
+   
    Install dependencies: pip install flask flask-pymongo flask-cors numpy
+   
    Start MongoDB locally at mongodb://127.0.0.1:27017/pspi
+   
    Run: sudo systemctl start mongod
+   
    Run the application: python app.py
-   Open in browser: http://127.0.0.1:5000/
-
+   
+   Open in browser: http://127.0.0.1:5000
